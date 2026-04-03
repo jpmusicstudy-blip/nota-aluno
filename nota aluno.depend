@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1775237829 source:c:\users\computador\documents\c\nota aluno\main.c
+	<stdio.h>
+	<stdlib.h>
+
